@@ -1,3 +1,47 @@
+# Technical demo of pest-plugin-browser-cdp
+
+> [!IMPORTANT]
+> **This is not the TryPost repository.** This fork is only a technical demo. It shows what
+> [pest-plugin-browser-cdp](https://github.com/sorge-it/pest-plugin-browser-cdp) can do with the
+> browser tests of a real project.
+>
+> Do not install TryPost from here: the project itself is at
+> **[trypostit/trypost](https://github.com/trypostit/trypost)**. This fork is not affiliated with TryPost or
+> endorsed by it.
+
+The demo runs the browser tests of TryPost twice: with
+[pest-plugin-browser](https://github.com/pestphp/pest-plugin-browser), and with
+pest-plugin-browser-cdp, which needs no Node and no Playwright. Each run shows which tests pass with
+each package, and the time, CPU and memory of both.
+
+- [The runs](https://github.com/sorge-it/trypost-pest-browser-cdp-demo/actions/workflows/browser-tests.yml)
+- [How it works, and how to run it yourself](.github/browser-tests/README.md)
+- [What the fork changes](https://github.com/sorge-it/trypost-pest-browser-cdp-demo/compare/42e7a2c63bdbe1bcf9a00db7d1154f7969d11316...pest-plugin-browser-cdp)
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+---
+
+<h1 align="center">↓ The original README of TryPost ↓</h1>
+
+---
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 <p align="center">
   <img src="public/images/trypost/logo-dark.png" alt="TryPost" width="190">
 </p>
